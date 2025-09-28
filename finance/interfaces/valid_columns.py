@@ -1,0 +1,1 @@
+valid_columns = ['Date', 'Adj Close', 'Close', 'High', 'Low', 'Open', 'Volume']
